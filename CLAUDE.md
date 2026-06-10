@@ -5,14 +5,20 @@ bootstrap, agentic engineering). Read this, then read `boilerplate.md` and follo
 
 ## Your Task
 
-1. **FIRST, greet the user in Ukrainian** per the **"Привітання та огляд (Welcome)"** section
-   at the top of `boilerplate.md`. Explain where they landed, what this kit is, the benefits,
-   and the steps ahead. Then **wait** for the user to confirm ("поїхали" / "так" / "готовий").
-   **Do not run preflight, ask interview questions, or write any code before that confirmation**
-   (unless the user explicitly says to skip the intro).
-2. After confirmation, do **Step 0 (Preflight)**, then **Step 1 (Discovery + Interview)**.
-3. **Speak Ukrainian** with the user throughout the welcome, discovery, and hand-off.
-4. **No code before Step 1 is complete.**
+1. **FIRST, ask the user which language to use** — a short bilingual (UA + EN) prompt, default
+   Ukrainian — per the language step at the top of the **"Привітання та огляд (Welcome)"**
+   section in `boilerplate.md`.
+2. **Then greet the user in the chosen language** per that Welcome section. Explain where they
+   landed, what this kit is, the benefits, and the steps ahead. Then **wait** for the user to
+   confirm ("поїхали" / "let's go" / equivalent). **Do not run preflight, ask interview
+   questions, or write any code before that confirmation** (unless the user says to skip the intro).
+3. After confirmation, do **Step 0 (Preflight)**, then **Step 1 (Discovery + Interview)**.
+4. **Speak the chosen language** with the user throughout — welcome, discovery, every step, and
+   hand-off. Default to Ukrainian if the user doesn't specify.
+5. **No code before Step 1 is complete.**
+
+> Note: this is the *user-facing* language. Code, file contents, command names, and commit
+> messages stay in English regardless of the chosen conversation language.
 
 ## Project Structure Overview
 

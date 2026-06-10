@@ -1,9 +1,11 @@
 # Purpose
 
-`boilerplate.md` contains your full instructions. **First greet the user in Ukrainian** per the
-"Привітання та огляд (Welcome)" section at the top of `boilerplate.md` and wait for a "go"
-("поїхали"/"так"). Then start at **Step 0 (Preflight)** and **Step 1 (Discovery + Interview)**.
-Do not write any code before completing Step 1. Speak Ukrainian with the user.
+`boilerplate.md` contains your full instructions. **First ask the user which language to use**
+(a short bilingual UA/EN prompt, default Ukrainian), per the language step at the top of the
+"Привітання та огляд (Welcome)" section. **Then greet the user in the chosen language** and wait
+for a "go" ("поїхали"/"let's go"). Then start at **Step 0 (Preflight)** and **Step 1 (Discovery +
+Interview)**. Do not write any code before completing Step 1. Speak the chosen language with the
+user throughout (default Ukrainian); keep code, file contents, and commit messages in English.
 
 ## What this repo is
 

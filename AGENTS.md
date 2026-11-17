@@ -31,7 +31,7 @@ Running the bootstrap greets the user (UA), runs discovery, then produces a new 
 `<project-name>/`: governance/docs at repo root, all app code under `app/` — never mixed. Flow:
 
 **Welcome (UA) → Preflight → Discovery + Interview → Scaffold → Docs → Hello-world (spec-first)
-→ Working agreement → Dev server → Retrospective → Hand-off.**
+→ Harness (permissions + hooks) → Working agreement → Dev server → Retrospective → Hand-off.**
 
 ## Editing this repo
 

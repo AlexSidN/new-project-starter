@@ -36,7 +36,8 @@ A welcome-first, spec-first workflow:
 1. **Discovery + Interview** — understand the idea before scaffolding *(this kit's addition)*
 2. Scaffold the project
 3. Build documentation skeleton (rich `overview.md` from discovery)
-4. Implement a hello-world feature (spec-first)
+4. Implement a hello-world feature (spec-first: Given/When/Then spec, red commit, executable DoD)
+   and install the harness (`.claude/settings.json` permissions + hooks) *(PAPE-inspired addition)*
 5. Establish working agreement
 6. Configure dev server
 7. Conduct retrospective
